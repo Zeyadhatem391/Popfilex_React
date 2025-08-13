@@ -1,0 +1,99 @@
+body {
+  background: linear-gradient(135deg, #0d0d0d, #1c1c1c);
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.profile-container {
+  max-width: 700px;
+  margin: auto;
+  padding: 2rem 1rem;
+}
+
+.profile-img-large {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #00bfff;
+  box-shadow: 0 0 30px rgba(0, 191, 255, 0.5);
+  transition: transform 0.4s ease;
+}
+
+.profile-img-large:hover {
+  transform: scale(1.1) rotate(3deg);
+}
+
+.profile-name {
+  font-size: 2.4rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.profile-email {
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+
+.profile-card {
+  background: #222222;
+  border-radius: 20px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+  animation: fadeIn 0.8s ease forwards;
+}
+/* الأزرار */
+.btn-primary, .btn-outline-danger {
+  font-size: 1.2rem;
+  padding: 0.8rem 1.6rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover, .btn-outline-danger:hover {
+  transform: scale(1.05);
+}
+
+/* زر العودة */
+.btn-outline-primary {
+  border-color: #00bfff;
+  color: #00bfff;
+}
+
+.btn-outline-primary:hover {
+  background-color: #00bfff;
+  color: #fff;
+}
+
+/* أنيميشن الظهور */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* تجاوب ممتاز على الموبايل */
+@media (max-width: 576px) {
+  .profile-img-large {
+    width: 140px;
+    height: 140px;
+  }
+  .profile-name {
+    font-size: 1.6rem;
+  }
+  .profile-email,
+  .profile-info-value {
+    font-size: 1rem;
+  }
+  .profile-card {
+    padding: 1.5rem;
+  }
+  .btn-primary, .btn-outline-danger {
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.7rem;
+  }
+}

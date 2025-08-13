@@ -1,0 +1,108 @@
+nav {
+    padding: 10px;
+    font-size: 17px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.sticky-top {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background-color: #000;
+    padding: 0.5rem 1rem;
+}
+
+
+.navbar-brand {
+    color: #e50914 !important;
+    font-weight: 700 !important;
+    font-size: 1.5rem !important;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+}
+
+.nav-link {
+    color: white !important;
+    position: relative;
+    margin: 0 0.6rem;
+    transition: color 0.3s ease;
+    padding-bottom: 4px;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #e50914;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: #e50914 !important;
+}
+
+.navbar .dropdown-toggle img {
+    object-fit: cover;
+}
+
+/* إخفاء السهم (caret) */
+.no-caret::after {
+    display: none !important;
+}
+
+/* تخصيص القائمة المنسدلة */
+.dropdown-menu {
+    background-color: #000 !important;
+    /* خلفية سودة */
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.5rem 0;
+    min-width: 180px;
+}
+
+/* عناصر القائمة المنسدلة */
+.dropdown-menu .dropdown-item {
+    color: #fff !important;
+    /* نص أبيض */
+    padding: 0.5rem 1rem;
+    transition: background-color 0.2s;
+}
+
+/* تأثير hover */
+.dropdown-menu .dropdown-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* الخط الفاصل في القائمة */
+.dropdown-divider {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+
+.user-dropdown {
+    min-width: 220px;
+}
+
+.user-dropdown img {
+    border: 2px solid #e50914;
+}
+
+.user-dropdown h6,
+.user-dropdown small {
+    color: #fff;
+}
+
+.user-dropdown .dropdown-divider {
+    border-color: rgba(255, 255, 255, 0.2);
+}

@@ -1,0 +1,46 @@
+.auth-container {
+  height: 100vh;
+  background-color: #111;
+  padding: 20px;
+}
+
+.auth-box {
+  width: 100%;
+  max-width: 400px;
+  background: #1e1e1e;
+  border-radius: 10px;
+  color: #fff;
+  animation: fadeInUp 0.8s ease;
+}
+
+.auth-box input {
+  background: #2c2c2c;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.auth-box input::placeholder {
+  color: #bbb;
+}
+
+.auth-box input:focus {
+  border-color: #dc3545;
+  background-color: #333;
+  color: #fff;
+}
+
+.toggle-text {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,111 @@
+.pop-genre-section {
+  margin: 40px 20px;
+  color: white;
+}
+
+.pop-genre-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.pop-genre-header h2 {
+  font-size: 1.5rem;
+}
+
+.pop-view-more {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.pop-view-more:hover {
+  background: white;
+  color: black;
+}
+
+.pop-slider-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.pop-slider {
+  display: flex;
+  gap: 12px;
+  overflow-x: hidden;
+  padding-bottom: 10px;
+}
+
+.pop-movie-card {
+  min-width: 160px;
+  flex-shrink: 0;
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.pop-movie-card:hover {
+  transform: scale(1.05);
+}
+
+.pop-movie-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+
+.pop-overlay {
+  position: absolute;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  color: white;
+  padding: 10px;
+  width: 100%;
+  text-align: center;
+}
+
+.pop-link-wrapper {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* @media (max-width: 768px) {
+  .pop-movie-card {
+    min-width: 120px;
+  }
+
+  .pop-view-more {
+    font-size: 0.75rem;
+    padding: 4px 10px;
+  }
+
+  .pop-genre-header h2 {
+    font-size: 1.2rem;
+  }
+} */
+
+
+@media (max-width: 768px) {
+  .pop-movie-card {
+    flex: 0 0 45%;
+
+    max-width: 45%;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .pop-movie-card {
+    flex: 0 0 80%;
+    max-width: 80%;
+  }
+}

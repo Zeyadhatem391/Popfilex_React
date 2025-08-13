@@ -1,0 +1,71 @@
+/* Container */
+.add-profile-container {
+  min-height: 100vh;
+  background-color: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Form */
+.add-profile-form {
+  width: 100%;
+  max-width: 500px;
+  background-color: #222;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.08);
+}
+
+/* Heading */
+.add-profile-form h2 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.add-profile-form label {
+  display: block;
+  margin-bottom: 5px;
+  color: #fff;
+  font-weight: 500;
+}
+
+/* Inputs */
+.add-profile-form input[type="text"],
+.add-profile-form input[type="date"],
+.add-profile-form input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  background-color: #333;
+  border: 1px solid #444;
+  border-radius: 6px;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+/* Submit Button */
+.add-profile-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-profile-form button:hover {
+  background-color: #0b5ed7;
+}
+
+/* Messages */
+.add-profile-form p {
+  font-size: 14px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}

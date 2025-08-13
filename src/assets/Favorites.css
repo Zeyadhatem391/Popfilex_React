@@ -1,0 +1,90 @@
+.fav-page {
+    padding: 20px;
+    background-color: #111;
+    color: #fff;
+    min-height: 100vh;
+}
+
+.fav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    justify-items: center;
+    padding: 20px;
+}
+
+.fav-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.fav-card {
+    background-color: #1c1c1c;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s;
+    width: 100%;
+    max-width: 200px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.fav-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.fav-title {
+    font-weight: bold;
+    color: white;
+    margin-top: 10px;
+}
+
+.fav-card:hover {
+    transform: scale(1.05);
+}
+
+.fav-empty {
+    padding: 40px;
+    text-align: center;
+    font-size: 18px;
+    color: #ccc;
+}
+
+.fav-card-wrapper {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.fav-delete-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(255, 0, 0, 0.8);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 4px 8px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background 0.3s;
+}
+
+.fav-delete-btn:hover {
+    background: rgba(255, 0, 0, 1);
+}
+
+@media (max-width: 600px) {
+    .fav-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h2 {
+        font-size: 18px !important;
+    }
+}

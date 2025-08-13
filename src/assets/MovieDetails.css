@@ -1,0 +1,121 @@
+.md-page {
+  padding: 20px;
+  color: white;
+  max-width: 1000px;
+  margin: auto;
+  font-family: sans-serif;
+}
+
+.md-title {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.md-trailer iframe {
+  width: 100%;
+  height: 500px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.md-meta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.md-rating {
+  font-size: 1.2rem;
+}
+
+.md-fav-btn {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.md-fav-btn.active {
+  background: green;
+  border-color: green;
+  color: white;
+}
+
+.md-fav-btn:hover {
+  background: white;
+  color: black;
+}
+
+.md-overview {
+  margin: 20px 0;
+  line-height: 1.6;
+}
+
+.md-info {
+  background: #222;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.md-info div {
+  margin-bottom: 5px;
+}
+
+.md-cast {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.md-cast-card {
+  width: calc(33.33% - 12px);
+  background: #333;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 8px;
+}
+
+.md-cast-card img {
+  width: 60px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.md-cast-name {
+  font-weight: bold;
+}
+
+.md-cast-role {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.md-poster-fallback {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: block;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 768px) {
+  .md-trailer iframe {
+    height: 250px;
+  }
+
+  .md-cast-card {
+    width: calc(50% - 8px);
+  }
+}
