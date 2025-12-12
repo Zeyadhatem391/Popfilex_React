@@ -48,7 +48,7 @@ const About = () => {
      
           <div className="col-lg-5 col-md-12">
             <img
-              src="./Portfolio.png"
+              src="./Portfolio.jpeg"
               alt="About"
               className="img-fluid shadow rounded-4"
             />
